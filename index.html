@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Eka Febriano - Portofolio & CV</title>
+    
+    <!-- Google Fonts: Poppins (Heading), Inter (Body), Nunito (Rounded Name) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Nunito:wght@700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                        roundedName: ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#112240',   // Navy Blue (Berdasarkan aksen CV)
+                        secondary: '#475569', // Slate Gray
+                        accent: '#2563eb',    // Blue link color
+                        lightbg: '#f8fafc',   // Soft background
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-lightbg text-primary font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4 text-white hover:text-primary">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Dikosongkan sesuai permintaan -->
+                <div></div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 lg:space-x-8">
+                    <a href="#beranda" class="text-sm font-medium text-slate-600 hover:text-accent transition">Beranda</a>
+                    <a href="#profil" class="text-sm font-medium text-slate-600 hover:text-accent transition">Profil</a>
+                    <a href="#pengalaman" class="text-sm font-medium text-slate-600 hover:text-accent transition">Pengalaman</a>
+                    <a href="#keahlian" class="text-sm font-medium text-slate-600 hover:text-accent transition">Keahlian</a>
+                    <a href="#proyek" class="text-sm font-medium text-slate-600 hover:text-accent transition">Proyek</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-primary focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Diperbaiki Tampilannya Center) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full left-0 top-full">
+            <div class="px-6 py-5 flex flex-col items-center space-y-5 text-center">
+                <a href="#beranda" class="text-sm font-medium text-secondary w-full hover:text-accent">Beranda</a>
+                <a href="#profil" class="text-sm font-medium text-secondary w-full hover:text-accent">Profil</a>
+                <a href="#pengalaman" class="text-sm font-medium text-secondary w-full hover:text-accent">Pengalaman & Pendidikan</a>
+                <a href="#keahlian" class="text-sm font-medium text-secondary w-full hover:text-accent">Keahlian</a>
+                <a href="#proyek" class="text-sm font-medium text-secondary w-full hover:text-accent">Proyek</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="beranda" class="min-h-screen flex items-center pt-10 lg:pt-24 px-6 lg:px-8 relative border-b border-gray-200 hero-bg">
+        <!-- Overlay resolusi Desktop: Opacity lebih rendah agar foto background makin dominan dan terlihat -->
+        <div class="absolute inset-0 bg-white/75 lg:bg-gradient-to-r lg:from-slate-900/60 lg:from-[5%] lg:via-white/5 lg:via-[50%] lg:to-slate-900/60 lg:to-[95%] z-0"></div>
+
+        <!-- Tampilan Tengah/Centered tanpa Gambar Profil -->
+        <div class="max-w-7xl mx-auto w-full flex flex-col items-center justify-center relative z-10">
+            
+            <div data-aos="fade-up" data-aos-duration="1000" class="text-center w-full max-w-4xl mt-2 lg:mt-0">
+                <p class="text-sm text-secondary mb-2 font-medium text-center" data-aos="fade-up" data-aos-delay="100">Mahasiswa D4 Information Management - Universitas Negeri Surabaya</p>
+                <!-- Menggunakan font Nunito untuk gaya rounded corners text -->
+                <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-roundedName font-extrabold text-primary leading-tight mb-4 tracking-tight flex flex-row justify-center items-center gap-1 md:gap-2" data-aos="fade-up" data-aos-delay="200">
+                    Aditya Eka Febriano
+                    <!-- Ikon Centang Biru (Verified Badge) -->
+                    <span class="relative flex items-center justify-center text-blue-500" title="Verified">
+                        <i class="fas fa-certificate text-[20px] sm:text-[24px] lg:text-[38px]"></i>
+                        <i class="fas fa-check text-white text-[10px] sm:text-[12px] lg:text-[18px] absolute"></i>
+                    </span>
+                </h1>
+                
+                <h2 class="text-xs sm:text-sm lg:text-2xl font-medium text-secondary mb-6 leading-snug px-2 lg:px-0 text-center" data-aos="fade-up" data-aos-delay="300">
+                    Mobile Apps Developer | Web Developer | UI/UX Designer | Prompt Engineer | IT Support
+                </h2>
+                
+                <div class="flex flex-col sm:flex-row justify-center gap-2 sm:gap-4 text-sm text-secondary mb-8" data-aos="fade-up" data-aos-delay="400">
+                    <span class="flex items-center justify-center"><i class="fas fa-envelope mr-2 text-accent"></i> adityaef12@gmail.com</span>
+                    <span class="flex items-center justify-center"><i class="fas fa-phone mr-2 text-accent"></i> 0859 1804 18961</span>
+                    <span class="flex items-center justify-center"><i class="fab fa-linkedin mr-2 text-accent"></i> aditya-febriano-08b93b288</span>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="500">
+                    <a href="#proyek" class="px-7 py-3 bg-primary text-white text-sm font-medium rounded hover:bg-slate-800 transition shadow-md hover:shadow-lg text-center">
+                        Lihat Proyek
+                    </a>
+                    <a href="https://linkedin.com/in/aditya-febriano-08b93b288" target="_blank" class="px-7 py-3 bg-white text-primary border border-gray-300 text-sm font-medium rounded hover:bg-gray-50 transition flex items-center justify-center">
+                        <i class="fab fa-linkedin mr-2"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Profil / About Section -->
+    <section id="profil" class="py-20 px-6 lg:px-8 bg-lightbg">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="md:col-span-1" data-aos="fade-up">
+                <h2 class="text-2xl font-heading font-bold text-primary mb-4">Biodata</h2>
+                <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm space-y-4">
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold mb-1">Nama</p>
+                        <p class="text-primary font-medium text-sm">Aditya Eka Febriano</p>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold mb-1">Tanggal Lahir</p>
+                        <p class="text-primary font-medium text-sm">Gresik, 28 Februari 2005</p>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold mb-1">Domisili</p>
+                        <p class="text-primary font-medium text-sm">Gresik, Jawa Timur</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-2" data-aos="fade-up" data-aos-delay="100">
+                <h2 class="text-2xl font-heading font-bold text-primary mb-4">Tentang Saya</h2>
+                <div class="bg-white p-6 lg:p-8 rounded-lg border border-gray-200 shadow-sm">
+                    <!-- Ukuran huruf disamakan dengan Pengalaman (text-sm) agar rapi, terutama dimobile -->
+                    <p class="text-secondary text-sm leading-relaxed mb-4 text-justify">
+                        Sebagai mahasiswa D4 Information Management Universitas Negeri Surabaya yang dinamis, saya memiliki minat mendalam pada UI/UX design dan desain grafis (termasuk ilustrasi poster). Saya mahir dalam pengembangan web menggunakan HTML, CSS, dan PHP, serta memiliki pengalaman dasar membangun aplikasi sederhana dengan Flutter.
+                    </p>
+                    <p class="text-secondary text-sm leading-relaxed text-justify">
+                        Saya aktif memanfaatkan AI tools untuk eksplorasi referensi desain dan efisiensi pengembangan. Kemampuan adaptasi, fokus, dan strategi yang saya asah melalui hobi badminton, membuat saya siap untuk belajar dan memberikan kontribusi nyata dalam lingkungan pengembangan perangkat lunak yang inovatif.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman & Pendidikan -->
+    <section id="pengalaman" class="py-20 px-6 lg:px-8 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+            
+            <!-- Kolom Pengalaman -->
+            <div data-aos="fade-right">
+                <h2 class="text-2xl font-heading font-semibold text-primary mb-8">Pengalaman</h2>
+                
+                <div class="space-y-8">
+                    <!-- Exp 1: Celerates CAMP Studi Independen -->
+                    <div class="relative pl-6 border-l-2 border-blue-100">
+                        <div class="absolute w-3 h-3 bg-accent rounded-full -left-[7px] top-1"></div>
+                        <div class="flex items-center gap-3 mb-2">
+                            <img src="assets/images/Celerates CAMP.png" alt="Celerates CAMP Logo" class="w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 object-contain shrink-0">
+                            <h3 class="text-lg font-heading font-semibold text-primary">Full Stack Web Developer (Studi Independen)</h3>
+                        </div>
+                        <p class="text-sm font-medium text-accent mb-2">Celerates CAMP | Sekarang (Selama 4 Bulan)</p>
+                        <p class="text-secondary text-sm leading-relaxed text-justify">
+                            Mengikuti Celerates CAMP pada track <strong>Full Stack Web Development</strong> (Studi Independen Mandiri). Mendapatkan pelatihan intensif bermetode berbasis proyek nyata (<em>project-based learning</em>) yang berfokus pada ekosistem pengembangan web modern, mulai dari antarmuka frontend interaktif, backend andal (termasuk Node.js), hingga pengelolaan basis data terstruktur menggunakan PostgreSQL. Mengadopsi keterampilan standar industri dengan penerapan metodologi terkini untuk membangun produk teknologi yang skalabel.
+                        </p>
+                    </div>
+
+                    <!-- Exp 2: Internship Gresik -->
+                    <div class="relative pl-6 border-l-2 border-blue-100">
+                        <div class="absolute w-3 h-3 bg-accent rounded-full -left-[7px] top-1"></div>
+                        <div class="flex items-center gap-3 mb-2">
+                            <img src="assets/images/Dinas Gresik.png" alt="Dinas Gresik Logo" class="w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 object-contain shrink-0">
+                            <h3 class="text-lg font-heading font-semibold text-primary">Full Stack Web Developer (Internship)</h3>
+                        </div>
+                        <p class="text-sm font-medium text-accent mb-2">Dinas Pariwisata dan Kebudayaan Kabupaten Gresik | Sep 2025 - Des 2025 (4 Bulan)</p>
+                        <p class="text-secondary text-sm leading-relaxed text-justify">
+                            Membangun platform "1 Hari di Gresik" secara end-to-end menggunakan Laravel. Merancang arsitektur basis data, antarmuka responsif, serta fitur rencana perjalanan otomatis dan manual berdasarkan minat wisatawan. Mengembangkan custom CMS (Admin Panel) untuk mengelola data destinasi wisata secara dinamis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolom Pendidikan & Sertifikasi -->
+            <div data-aos="fade-left">
+                <h2 class="text-2xl font-heading font-semibold text-primary mb-8">Pendidikan</h2>
+                
+                <div class="space-y-6 mb-12">
+                    <div class="bg-lightbg p-5 rounded-lg border border-gray-200">
+                        <div class="flex justify-between items-start mb-2 gap-3">
+                            <div class="flex items-center gap-3 flex-1">
+                                <img src="assets/images/Universitas Negeri Surabaya.png" alt="UNS Logo" class="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 object-contain shrink-0">
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-heading font-semibold text-primary">Universitas Negeri Surabaya</h3>
+                                </div>
+                            </div>
+                            <span class="text-sm text-secondary font-medium shrink-0 text-right">2023 - Sekarang</span>
+                        </div>
+                        <p class="text-sm font-medium text-accent">D4 Information Management</p>
+                        <div class="flex flex-col xl:flex-row justify-between xl:items-center mt-2 gap-1 xl:gap-0">
+                            <p class="text-sm text-secondary">Semester 6 | IPS: <span class="font-bold text-primary">3.89/4.00</span></p>
+                            <span class="text-xs text-red-500 italic">Remaining Online Night Classes</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-lightbg p-5 rounded-lg border border-gray-200">
+                        <div class="flex justify-between items-start mb-2 gap-3">
+                            <div class="flex items-center gap-3 flex-1">
+                                <img src="assets/images/SMK Negeri 1 Duduksampeyan.png" alt="SMK Logo" class="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 object-contain shrink-0">
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-heading font-semibold text-primary">SMK Negeri 1 Duduksampeyan</h3>
+                                </div>
+                            </div>
+                            <span class="text-sm text-secondary font-medium shrink-0 text-right">2020 - 2023</span>
+                        </div>
+                        <p class="text-sm font-medium text-accent">Welding Technique</p>
+                        <p class="text-sm text-secondary mt-1">Nilai Akhir: 84 (Lulus)</p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-heading font-semibold text-primary mb-8">Sertifikasi</h2>
+                
+                <div class="space-y-4">
+                    <div class="border-b border-gray-200 pb-4">
+                        <div class="flex justify-between items-start gap-3 mb-2">
+                            <div class="flex items-center gap-3 flex-1">
+                                <img src="assets/images/Amazon Web Services.png" alt="AWS Logo" class="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 object-contain shrink-0">
+                                <div class="flex-1">
+                                    <h3 class="text-base font-semibold text-primary">Cloud Essentials Knowledge Badge</h3>
+                                </div>
+                            </div>
+                            <span class="text-sm text-secondary shrink-0">2024</span>
+                        </div>
+                        <p class="text-sm text-accent mb-1">Amazon Web Services</p>
+                        <p class="text-xs text-secondary text-justify">Memahami layanan cloud dan penerapan dasar-dasarnya secara efektif.</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-start gap-3 mb-2">
+                            <div class="flex items-center gap-3 flex-1">
+                                <img src="assets/images/Young Graphic Designer.png" alt="Young Graphic Designer Logo" class="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 object-contain shrink-0">
+                                <div class="flex-1">
+                                    <h3 class="text-base font-semibold text-primary">Young Graphic Designer Training Program</h3>
+                                </div>
+                            </div>
+                            <span class="text-sm text-secondary shrink-0">2024</span>
+                        </div>
+                        <p class="text-sm text-accent mb-1">Kementerian Ketenagakerjaan RI</p>
+                        <p class="text-xs text-secondary text-justify">Meningkatkan keterampilan desain grafis melalui proyek kreatif yang menarik.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian & Keterampilan -->
+    <section id="keahlian" class="py-20 px-6 lg:px-8 bg-lightbg border-t border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-2xl font-heading font-semibold text-primary">Keahlian & Keterampilan</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Hard Skills -->
+                <div data-aos="fade-right">
+                    <!-- ICON diubah menjadi ikon tools pengembang (fa-tools) -->
+                    <h3 class="text-xl font-heading font-bold text-primary mb-6 flex items-center"><i class="fas fa-tools text-accent mr-3"></i> Keterampilan Teknis</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 border border-gray-200 rounded-lg">
+                            <h4 class="font-bold text-primary text-sm mb-1">HTML, CSS, dan JavaScript</h4>
+                            <p class="text-xs text-secondary">Menguasai teknologi web dasar untuk membangun antarmuka pengguna yang responsif, modern, dan fungsional.</p>
+                        </div>
+                        
+                        <div class="bg-white p-4 border border-gray-200 rounded-lg">
+                            <h4 class="font-bold text-primary text-sm mb-1">Node.js & PostgreSQL</h4>
+                            <p class="text-xs text-secondary">Mampu membedah dan mengonfigurasi fungsionalitas sistem skala perusahaan memalui struktur pengolahan API Backend dengan Node.js dan basis data relasional kompleks PostgreSQL.</p>
+                        </div>
+
+                        <div class="bg-white p-4 border border-gray-200 rounded-lg">
+                            <h4 class="font-bold text-primary text-sm mb-1">MySQL & PHP (Laravel)</h4>
+                            <p class="text-xs text-secondary">Mengelola perancangan database relasional sederhana via MySQL yang terintegrasi secara modular pada framework PHP (Laravel).</p>
+                        </div>
+                        <div class="bg-white p-4 border border-gray-200 rounded-lg">
+                            <h4 class="font-bold text-primary text-sm mb-1">Flutter (Dart)</h4>
+                            <p class="text-xs text-secondary">Mengembangkan aplikasi mobile interaktif, cross-platform intuitif pada environment mobile.</p>
+                        </div>
+
+                        <!-- Skill Tambahan (Python) -->
+                        <div class="bg-white p-4 border border-gray-200 rounded-lg">
+                            <h4 class="font-bold text-primary text-sm mb-1">Python</h4>
+                            <p class="text-xs text-secondary">Mampu mengembangkan program yang mengimplementasikan struktur algoritma berbasis objek (OOP), data processing, dan otomasi.</p>
+                        </div>
+
+                        <div class="bg-white p-4 border border-gray-200 rounded-lg">
+                            <h4 class="font-bold text-primary text-sm mb-1">Figma, Adobe Photoshop Generative Fill, Canva</h4>
+                            <p class="text-xs text-secondary">Terampil merancang UI/UX responsif serta membuat desain grafis dengan pemanfaatan fitur AI (penggabungan visual dan ide estetika) untuk efisiensi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills / Kelebihan -->
+                <div data-aos="fade-left" data-aos-delay="100">
+                    <!-- ICON diubah menjadi ikon kilat / inovasi (fa-bolt) -->
+                    <h3 class="text-xl font-heading font-bold text-primary mb-6 flex items-center"><i class="fas fa-bolt text-accent mr-3"></i> Kelebihan</h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div class="flex items-start bg-white p-4 border border-gray-200 rounded-lg">
+                            <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm mb-1">Desain UI/UX Cepat & Presisi</h4>
+                                <p class="text-xs text-secondary">Mampu membuat desain UI/UX yang responsif, estetis, dan user-friendly dengan cepat menggunakan Figma.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-4 border border-gray-200 rounded-lg">
+                            <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm mb-1">Implementasi Frontend Efisien</h4>
+                                <p class="text-xs text-secondary">Mengonversi desain Figma menjadi kode HTML, CSS, dan JavaScript yang responsif dan presisi dalam waktu singkat.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-4 border border-gray-200 rounded-lg">
+                            <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm mb-1">Pemanfaatan Tools AI</h4>
+                                <p class="text-xs text-secondary">Mengoptimalkan penggunaan plugin dan tools AI untuk desain presisi dan efisiensi alur kerja secara signifikan.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-4 border border-gray-200 rounded-lg">
+                            <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm mb-1">Kolaborasi Antar Tim</h4>
+                                <p class="text-xs text-secondary">Mampu bekerja secara efektif dalam tim multidisiplin untuk merealisasikan solusi produk secara komprehensif.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-4 border border-gray-200 rounded-lg">
+                            <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm mb-1">Detail-Oriented</h4>
+                                <p class="text-xs text-secondary">Memastikan setiap elemen desain berfungsi sesuai kebutuhan, menjaga konsistensi visual melalui perhatian pada kualitas kode dan visual.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="pt-20 pb-4 md:pb-10 px-6 lg:px-8 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-down">
+                <h2 class="text-2xl font-heading font-semibold text-primary">Proyek Portofolio</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Proyek 1 -->
+                <div class="border border-gray-200 bg-lightbg rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300" data-aos="fade-up">
+                    <div class="p-6 lg:p-8">
+                        <h3 class="text-xl font-heading text-primary mb-2">Website Rencana Perjalanan 1 Hari Di Gresik</h3>
+                        <p class="text-xs font-semibold text-accent mb-4">Dinas Pariwisata dan Kebudayaan Kabupaten Gresik</p>
+                        <p class="text-sm text-secondary mb-6 text-justify">
+                            Merancang dan membangun platform digital "1 Hari di Gresik" sebagai solusi inovatif membantu wisatawan merencanakan perjalanan efisien. Proyek bertanggung jawab penuh terhadap pengembangan end-to-end (arsitektur basis data hingga antarmuka pengguna).
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">Laravel</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">HTML/CSS/JS</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">PHP/MySQL</span>
+                        </div>
+                        <a href="https://pariwisata.gresikkab.go.id/rencana_perjalanan/" target="_blank" class="text-sm font-semibold text-accent hover:underline flex items-center">
+                            <i class="fas fa-external-link-alt mr-2"></i> Kunjungi Website
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyek 2 -->
+                <div class="border border-gray-200 bg-lightbg rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-6 lg:p-8">
+                        <h3 class="text-xl font-heading text-primary mb-2">Website Portofolio</h3>
+                        <p class="text-xs font-semibold text-accent mb-4">Personal Project</p>
+                        <p class="text-sm text-secondary mb-6 text-justify">
+                            Ruang digital yang menampilkan karya, pengalaman, dan keahlian di bidang UI/UX, Pengembangan Web, & Multi Platform. Dirancang untuk memberikan gambaran menyeluruh tentang identitas, alur kerja, dan proyek yang diselesaikan.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 mt-11">
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">HTML/CSS/JS</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">PHP</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">MySQL</span>
+                        </div>
+                        <a href="https://aditya2825-debug.github.io/Web-Portofolio" target="_blank" class="text-sm font-semibold text-accent hover:underline flex items-center">
+                            <i class="fas fa-external-link-alt mr-2"></i> Kunjungi Website
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyek 3 -->
+                <div class="border border-gray-200 bg-lightbg rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-6 lg:p-8">
+                        <h3 class="text-xl font-heading text-primary mb-2">Travel Pall App - UI/UX Design</h3>
+                        <p class="text-sm text-secondary mb-6 text-justify mt-4">
+                            Mendesain UI/UX untuk aplikasi perencanaan perjalanan, fokus pada alur pengguna yang intuitif dan tampilan visual yang menarik.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">Figma</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">UI/UX Prototyping</span>
+                        </div>
+                        <a href="https://linkedin.com/in/aditya-febriano-08b93b288" target="_blank" class="text-sm font-semibold text-accent hover:underline flex items-center">
+                            <i class="fab fa-linkedin mr-2"></i> Detail di LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyek 4 -->
+                <div class="border border-gray-200 bg-lightbg rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-6 lg:p-8">
+                        <h3 class="text-xl font-heading text-primary mb-2">Shortly App UI Design</h3>
+                        <p class="text-sm text-secondary mb-6 text-justify mt-4">
+                            Mendesain UI/UX untuk aplikasi e-commerce "Shortly" yang menyederhanakan proses pembelian produk (celana kolor) dengan fokus pada pengalaman pengguna yang mudah dan efektif.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">Figma</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">E-Commerce Design</span>
+                        </div>
+                        <a href="https://linkedin.com/in/aditya-febriano-08b93b288" target="_blank" class="text-sm font-semibold text-accent hover:underline flex items-center">
+                            <i class="fab fa-linkedin mr-2"></i> Detail di LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyek 5: DompetKU -->
+                <div class="border border-gray-200 bg-lightbg rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="400">
+                    <div class="p-6 lg:p-8">
+                        <h3 class="text-xl font-heading text-primary mb-2">Bikin DompetKU</h3>
+                        <p class="text-xs font-semibold text-accent mb-4">Personal Project</p>
+                        <p class="text-sm text-secondary mb-6 text-justify mt-4">
+                            Merancang dan membangun aplikasi "Bikin DompetKU" berbasis mobile menggunakan framework Flutter. Aplikasi ini mempermudah pencatatan pengelolaan keuangan pribadi, baik pemasukan maupun pengeluaran harian, secara efisien melalui antarmuka visual yang intuitif dan interaktif.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">Flutter</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">Dart</span>
+                            <span class="px-2 py-1 bg-white border border-gray-200 text-xs rounded text-slate-600">Mobile Tracker</span>
+                        </div>
+                        <a href="https://linkedin.com/in/aditya-febriano-08b93b288" target="_blank" class="text-sm font-semibold text-accent hover:underline flex items-center">
+                            <i class="fab fa-linkedin mr-2"></i> Detail di LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="pt-20 pb-16 px-6 lg:px-8 bg-lightbg border-t border-gray-200">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-down">
+                <h2 class="text-2xl font-heading font-semibold text-primary">Kirim Pesan / Masukan</h2>
+                <p class="text-xs md:text-sm text-secondary mt-2 text-center leading-relaxed">Pesan yang Anda kirimkan akan terusan langsung ke email saya. Terima kasih banyak atas waktu dan masukan berharga yang Anda berikan.</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-xl border border-gray-200 shadow-sm" data-aos="fade-up">
+                <form id="contactForm" class="space-y-6">
+                    <div>
+                        <label for="senderName" class="block text-sm font-medium text-secondary mb-2">Nama</label>
+                        <input type="text" id="senderName" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition text-sm" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div>
+                        <label for="senderMessage" class="block text-sm font-medium text-secondary mb-2">Pesan / Masukan</label>
+                        <textarea id="senderMessage" required rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition text-sm" placeholder="Tuliskan pesan atau masukan Anda di sini..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 bg-primary text-white text-sm font-medium rounded hover:bg-slate-800 transition shadow-md flex justify-center items-center">
+                        <i class="fas fa-paper-plane mr-2"></i> Kirim Pesan
+                    </button>
+                    <!-- Status message (Hidden secara default, akan digunakan oleh JavaScript API) -->
+                    <p id="formStatus" class="text-sm mt-4 text-center hidden font-medium"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-50 bg-primary text-white py-10 border-t border-slate-800 flex items-center">
+        <div class="max-w-7xl mx-auto w-full px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+            <div>
+                <p class="text-sm text-slate-300 font-medium">&copy; <span id="year"></span> Aditya Eka Febriano. All Rights Reserved.</p>
+            </div>
+            
+            <!-- Tambahan Link Instagram dan Email (untuk mempermudah orang DM / Contact) -->
+            <div class="flex gap-5 mt-4 md:mt-0">
+                <a href="mailto:adityaef12@gmail.com" title="Email Saya" class="text-slate-400 hover:text-white transition"><i class="fas fa-envelope text-xl"></i></a>
+                <a href="https://instagram.com/adiityaaee" target="_blank" title="Instagram @adiityaaee" class="text-slate-400 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="https://linkedin.com/in/aditya-febriano-08b93b288" target="_blank" title="LinkedIn" class="text-slate-400 hover:text-white transition"><i class="fab fa-linkedin text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
